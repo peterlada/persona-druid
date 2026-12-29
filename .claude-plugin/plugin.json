@@ -1,0 +1,18 @@
+{
+  "name": "persona-druid",
+  "version": "1.0.0",
+  "description": "Reviews native Android apps against Google's Material Design and Android quality guidelines.",
+  "author": {
+    "name": "peterlada",
+    "url": "https://github.com/peterlada"
+  },
+  "homepage": "https://github.com/peterlada/persona-druid",
+  "repository": "https://github.com/peterlada/persona-druid",
+  "license": "MIT",
+  "keywords": [
+    "design-review",
+    "android",
+    "material-design",
+    "jetpack-compose"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "persona-druid",
+  "owner": {
+    "name": "peterlada"
+  },
+  "description": "Reviews native Android apps against Google's Material Design and Android quality guidelines.",
+  "plugins": [
+    {
+      "name": "persona-druid",
+      "source": "./",
+      "description": "Reviews native Android apps against Google's Material Design and Android quality guidelines."
+    }
+  ]
+}

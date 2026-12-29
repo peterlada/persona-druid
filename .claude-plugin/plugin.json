@@ -1,6 +1,5 @@
 {
   "name": "persona-druid",
-  "version": "1.0.0",
   "description": "Reviews native Android apps against Google's Material Design and Android quality guidelines.",
   "author": {
     "name": "peterlada",

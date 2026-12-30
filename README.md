@@ -45,4 +45,4 @@ The notes summarise Google's [Material Design](https://m3.material.io) and [Andr
 
 [MIT](LICENSE), for the persona and the notes in this repository. It doesn't cover the guidelines they refer to.
 
-Other personas: [Pippin](https://github.com/peterlada/persona-pippin), [Archie](https://github.com/peterlada/persona-archie).
+Other personas: [Pippin](https://github.com/peterlada/persona-pippin), [Archie](https://github.com/peterlada/persona-archie), [Miles](https://github.com/peterlada/persona-miles).

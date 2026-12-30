@@ -2,6 +2,8 @@
 
 Druid is a design reviewer for native Android apps, and especially for the ones that started life on an iPhone. Give it a screen, a flow, a design or a pull request, and it says what isn't Android about it, which guideline says so, and what to use instead. It reports; it never changes your code.
 
+[![Support on Patreon](.github/patreon.svg)](https://www.patreon.com/peterlada)
+
 ## Install
 
 In Claude Code, from a terminal:
